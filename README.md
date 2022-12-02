@@ -1,4 +1,4 @@
-﻿# TSN_CSh_lab1
+﻿# TSN_CSh_lab1_c
 Решение квадратного уравнения на C# для Windows в Visual Studio 2022
 
 ![srcreenshot](screenshot.png)
